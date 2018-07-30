@@ -4,8 +4,10 @@ How Cfg4k works is that it will load the file in memory (Loader) and everything 
 
 When you add the caching layer, that conversion will only happen the first time and after each reload (a reload will invalidate the cache). So for an increased performance it is recommended to cache your provider.
 
+#### How to cache a provider
+
 ```kotlin
-val nonCached = ProxyConfigProvider(loader),
+val nonCached = ProxyConfigProvider(loader)
 val cached = CachedConfigProvider(ProxyConfigProvider(loader))
 val otherCached = ProxyConfigProvider(loader).cache()
 ```
