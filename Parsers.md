@@ -2,7 +2,9 @@ A parser is what knows how to convert from `ConfigObject` to `T` where `T` is an
 
 ```kotlin
 object IntParser : Parser<Int> {
-    override fun parse(value: ConfigObject, type: Class<*>, parser: Parser<*>?) = value.asString().toInt()
+    override fun parse(value: ConfigObject, type: Class<*>, parser: Parser<*>?): Int {
+        return value.asString().toInt()
+    }
 }
 ```
 
