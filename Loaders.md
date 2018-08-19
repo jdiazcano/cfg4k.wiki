@@ -7,6 +7,8 @@ fun reload()
 
 If you have a custom format that you need to load, you can implement this interface in order to extend the library.
 
+---
+
 Supported loaders:
 1. DefaultConfigLoader: This loader can take static map or vararg of pairs to create a loader from it.
 1. JsonConfigLoader: Load the properties from a Json file.
