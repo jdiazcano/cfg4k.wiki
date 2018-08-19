@@ -6,8 +6,9 @@ interface ConfigSource {
 }
 ```
 
-There are plenty of configuration sources already built in. Here's a list (in core):
+---
 
+There are plenty of configuration sources already built in. Here's a list (in core):
 1. URLConfigSource
 1. StringConfigSource
 1. StringRotationConfigSource
