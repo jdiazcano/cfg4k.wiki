@@ -8,6 +8,8 @@ object IntParser : Parser<Int> {
 }
 ```
 
+After that, register your parser in `Parsers` class, method `addParser()`
+
 List of the types supported out of the box:
 1. Int
 1. Long
