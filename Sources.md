@@ -9,10 +9,15 @@ interface ConfigSource {
 ---
 
 There are plenty of configuration sources already built in. Here's a list (in core):
-1. URLConfigSource
-1. StringConfigSource
-1. StringRotationConfigSource
-1. FunctionConfigSource
-1. StringFunctionConfigSource
-1. FileConfigSource
-1. ClasspathConfigSource
+1. File system
+1. Classpath
+1. Git
+1. URL
+1. S3
+1. Bitbucket
+1. Github
+1. String
+1. StringRotation
+1. Function
+1. StringFunction
+1. InputStream
