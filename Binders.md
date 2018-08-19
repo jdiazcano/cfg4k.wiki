@@ -12,3 +12,9 @@ fun main(args: Array<String>) {
     println("Port: ${databaseConfig.port()}")
 }
 ```
+
+---
+
+Built in binders:
+1. ProxyBinder: Uses Java `InvocationHandler` in order to implement the interface and intercept the calls to return the correct value.
+1. ByteBuddyBinder: Uses `ByteBuddy` to create a class that implements the interface and returns the value.
